@@ -88,6 +88,12 @@ The following is a list of things that are either required or good to have as yo
     * Don’t run coffee grounds down your sink/garbage disposal
 * Self leveling precision tamper
     * Ensures a good consistent & level tamp
+    * Size it to the inside diameter of your basket, or up to 0.5mm smaller. Too small leaves loose grounds at the wall, too big gets stuck
+    * Common sizes:
+        * 51mm: DeLonghi Dedica, Stilosa and La Specialista
+        * 53.3mm: Breville/Sage machines with a 54mm portafilter (Bambino, Barista Express, Pro and Touch)
+        * 58mm: Gaggia Classic, Rancilio Silvia, Breville Dual Boiler and most E61 machines. 58.5mm is for straight walled precision baskets, so measure first
+    * Other machines: [basket and tamper size by model](https://espressotoolbox.com/pages/compatibility)
     * Brands:
         * Normcore
             * Least Expensive
